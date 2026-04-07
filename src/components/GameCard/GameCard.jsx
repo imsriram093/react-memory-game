@@ -1,0 +1,24 @@
+import React from 'react';
+import clsx from 'classnames';
+
+import { CardState } from '@/models';
+
+export const GameCard = ({ onClick, card }) => {
+	const style = {};
+
+	if (card.state === CardState.Active) {
+		style.backgroundImage = `url(${card.path})`;
+	}
+
+	return (
+		<div
+			className={clsx('game-card', {
+				'game-card__active': card.state === CardState.Active,
+				'game-card__done': card.state === CardState.Done
+			})}
+			style={style}
+			onClick={() => onClick(card)}
+			role='button'
+		></div>
+	);
+};

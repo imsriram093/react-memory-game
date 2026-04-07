@@ -1,4 +1,4 @@
-# [Memory Game 🧠](https://doragrishaeva.github.io/react-memory-game/)
+# [Memory Game 🧠](https://imsriram093.github.io/react-memory-game/)
 
 Welcome to the Memory Game repository! This interactive game is designed to test and improve your memory by challenging you to match pairs of cards with identical images. With its responsive design, the game offers a seamless and engaging experience across a wide range of devices, from large desktop screens to mobile phones and tablets.
 
@@ -17,36 +17,41 @@ This project is built with:
 - 🪄 React
 - ⚡️ Vite
 - 🎨 Tailwind CSS
-- 📘 TypeScript
 - 🧲 MobX
 
 ## Getting Started 🚀
 
-Follow these simple steps to get a local copy up and running.
-
-## Installation 🚀
-
 Follow these steps to set up a local copy of the Memory Game:
 
-1. **Clone the repository**
+### 1. Clone the repository
 
-   First, clone the repository to your local machine using the following command:
+First, clone the repository to your local machine using the following command:
 
-   ```bash
-   git clone https://github.com/doragrishaeva/react-memory-game.git
+```bash
+git clone https://github.com/imsriram093/react-memory-game.git
+```
 
-2. **Install dependencies**
+### 2. Install dependencies
 
-   Navigate into the project directory and install the necessary dependencies:
+Navigate into the project directory and install the necessary dependencies:
 
-   ```bash
-   cd react-memory-game
-   npm install
+```bash
+cd react-memory-game
+npm install
+```
 
-3. **Run the development server**
+### 3. Run the development server
 
-   Start the development server to run the game locally:
+Start the development server to run the game locally:
 
-   ```bash
-   npm run dev
+```bash
+npm run dev
+```
 
+## Deployment 🌐
+
+To deploy the application to GitHub Pages, run the included deploy script. This will automatically build a production-ready bundle and push it to your `gh-pages` branch on GitHub:
+
+```bash
+npm run deploy
+```
